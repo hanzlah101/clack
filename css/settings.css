@@ -92,3 +92,25 @@
   background: var(--on-primary);
   transform: translateX(20px);
 }
+
+@media (hover: hover) and (pointer: fine) {
+  .segmented label:hover input:not(:checked) + span {
+    color: var(--text);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .switch::after {
+    transition: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .settings {
+    padding: 4px 16px;
+  }
+
+  .setting {
+    flex-wrap: wrap;
+  }
+}
