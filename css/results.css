@@ -1,0 +1,65 @@
+/* Results */
+
+.stat-value.is-hero {
+  color: var(--primary-text);
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.result-head {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.result-head > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.8125rem;
+}
+
+.result {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 32px 40px;
+}
+
+.result-scores {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 32px;
+}
+
+.result-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.result .stat-row,
+.result-actions {
+  grid-column: 1 / -1;
+}
+
+.result-actions .text-link {
+  margin-left: auto;
+  font-size: 0.9375rem;
+}
+
+.result .chart-point {
+  stroke: var(--bg);
+}
