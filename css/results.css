@@ -63,3 +63,25 @@
 .result .chart-point {
   stroke: var(--bg);
 }
+
+@media (max-width: 720px) {
+  .result {
+    grid-template-columns: 1fr;
+  }
+
+  .result-scores {
+    flex-direction: row;
+    gap: 48px;
+  }
+}
+
+@media (max-width: 640px) {
+  .stat-value.is-hero {
+    font-size: 3rem;
+  }
+
+  .result-actions .text-link {
+    width: 100%;
+    margin-left: 0;
+  }
+}
