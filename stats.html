@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clack · Stats</title>
+  <meta name="description" content="Your typing progress over time, personal bests and recent tests.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/stats.css">
+  <script src="js/common.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell">
+      <a class="logo" href="index.html">Clack<span class="logo-caret" aria-hidden="true"></span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">test</a>
+        <a href="stats.html" aria-current="page">stats</a>
+        <a href="learn.html">learn</a>
+        <a href="settings.html">settings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell page">
+    <div class="page-head">
+      <h1>Your stats</h1>
+      <p class="muted">Every test you finish is saved on this device.</p>
+    </div>
+
+    <div class="section" id="stats" hidden>
+      <div class="stat-cards">
+        <div class="card stat-card">
+          <span class="label">tests</span>
+          <span class="stat-value" id="total-tests"></span>
+          <span class="stat-note" id="total-time"></span>
+        </div>
+        <div class="card stat-card">
+          <span class="label">average wpm</span>
+          <span class="stat-value" id="average-wpm"></span>
+          <span class="stat-note" id="recent-wpm"></span>
+        </div>
+        <div class="card stat-card">
+          <span class="label">best wpm</span>
+          <span class="stat-value" id="best-wpm"></span>
+          <span class="stat-note" id="best-detail"></span>
+        </div>
+        <div class="card stat-card">
+          <span class="label">accuracy</span>
+          <span class="stat-value" id="average-accuracy"></span>
+          <span class="stat-note">average</span>
+        </div>
+      </div>
+
+      <section class="card section">
+        <div class="card-head">
+          <h2>Progress</h2>
+          <p class="muted" id="chart-range"></p>
+        </div>
+        <div class="chart" id="chart"></div>
+      </section>
+
+      <div class="stats-split">
+        <section class="card section">
+          <h2>Personal bests</h2>
+          <table>
+            <thead>
+              <tr>
+                <th class="label" scope="col">mode</th>
+                <th class="label" scope="col">wpm</th>
+                <th class="label" scope="col">acc</th>
+              </tr>
+            </thead>
+            <tbody id="bests"></tbody>
+          </table>
+        </section>
+
+        <section class="card section">
+          <h2>Recent tests</h2>
+          <table>
+            <thead>
+              <tr>
+                <th class="label" scope="col">date</th>
+                <th class="label" scope="col">mode</th>
+                <th class="label" scope="col">wpm</th>
+                <th class="label" scope="col">acc</th>
+              </tr>
+            </thead>
+            <tbody id="recent"></tbody>
+          </table>
+        </section>
+      </div>
+    </div>
+
+    <section class="card empty" id="empty" hidden>
+      <p>No tests yet. Your totals, progress and personal bests appear after your first test.</p>
+      <a class="button button-primary" href="index.html">Take a test</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <p>© 2026 Clack</p>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
