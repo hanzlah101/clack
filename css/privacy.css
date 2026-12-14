@@ -1,0 +1,80 @@
+/* Privacy */
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  font-size: 1.0625rem;
+}
+
+.summary strong {
+  font-weight: 500;
+}
+
+.section-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 0.875rem;
+}
+
+.section-links a {
+  display: flex;
+  gap: 8px;
+  color: var(--grey);
+  text-decoration: none;
+}
+
+.policy-number {
+  color: var(--primary-text);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.policy {
+  display: flex;
+  flex-direction: column;
+}
+
+.policy-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 32px;
+  scroll-margin-top: 24px;
+}
+
+.policy-section + .policy-section {
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+.policy-section h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 1.375rem;
+}
+
+.policy-section h2 .policy-number {
+  font-size: 1rem;
+}
+
+.policy-section p,
+.policy-section li {
+  max-width: 62ch;
+  color: var(--grey);
+}
+
+.policy ul {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.policy li::marker {
+  color: var(--primary);
+}
