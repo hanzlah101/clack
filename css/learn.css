@@ -1,0 +1,299 @@
+/* Learn */
+
+.doc {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.toc {
+  position: sticky;
+  top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.toc ol {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toc a {
+  display: flex;
+  gap: 10px;
+  padding: 6px 0 6px 16px;
+  border-left: 1px solid var(--line);
+  color: var(--grey);
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+
+.section-number {
+  color: var(--primary-text);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.lessons {
+  display: flex;
+  flex-direction: column;
+}
+
+.lesson {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 32px;
+  scroll-margin-top: 24px;
+}
+
+.lesson + .lesson {
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+.lesson h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 1.375rem;
+}
+
+.lesson h2 .section-number {
+  font-size: 1rem;
+}
+
+.lesson p,
+.lesson li {
+  max-width: 62ch;
+  color: var(--grey);
+}
+
+.lesson strong {
+  color: var(--text);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.checklist li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.checklist li::before {
+  content: "";
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  transform: translateY(-2px);
+  background: var(--primary);
+}
+
+.figure {
+  display: flex;
+  margin: 0;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.home-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-family: var(--font-mono);
+}
+
+.home-keys .key-gap {
+  width: 24px;
+}
+
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  font-family: var(--font-mono);
+}
+
+.key-row {
+  display: flex;
+  gap: 6px;
+}
+
+.key-row:nth-child(2) {
+  margin-left: 20px;
+}
+
+.key-row:nth-child(3) {
+  margin-left: 52px;
+}
+
+.key {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: clamp(26px, 6.4vw, 48px);
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: inset 0 -3px 0 var(--finger, var(--line));
+  background: var(--bg);
+  color: var(--text);
+  font-size: clamp(0.75rem, 3vw, 1rem);
+}
+
+.key.home::after {
+  content: "";
+  position: absolute;
+  bottom: 22%;
+  width: 28%;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--grey);
+}
+
+.key-space {
+  width: clamp(160px, 40vw, 300px);
+  aspect-ratio: auto;
+  height: clamp(26px, 6.4vw, 48px);
+  color: var(--grey);
+  font-size: 0.8125rem;
+}
+
+[data-finger="pinky"] {
+  --finger: var(--finger-pinky);
+}
+
+[data-finger="ring"] {
+  --finger: var(--finger-ring);
+}
+
+[data-finger="middle"] {
+  --finger: var(--finger-middle);
+}
+
+[data-finger="index"] {
+  --finger: var(--finger-index);
+}
+
+[data-finger="thumb"] {
+  --finger: var(--grey);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 20px;
+  margin: 0;
+  padding: 0;
+  color: var(--text);
+  font-size: 0.875rem;
+  list-style: none;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend li::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--finger);
+}
+
+.scoring {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  margin: 0;
+}
+
+.scoring dt,
+.scoring dd {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.scoring dt {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.scoring dd {
+  margin: 0;
+  color: var(--grey);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .toc a:hover {
+    color: var(--text);
+  }
+}
+
+@media (max-width: 720px) {
+  .doc {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .toc {
+    position: static;
+  }
+
+  .toc ol {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+  }
+
+  .toc a {
+    padding: 0;
+    border-left: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .scoring {
+    grid-template-columns: 1fr;
+  }
+
+  .scoring dd {
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .key-row {
+    gap: 4px;
+  }
+
+  .key-row:nth-child(2) {
+    margin-left: 12px;
+  }
+
+  .key-row:nth-child(3) {
+    margin-left: 30px;
+  }
+}
