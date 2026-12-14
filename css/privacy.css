@@ -78,3 +78,26 @@
 .policy li::marker {
   color: var(--primary);
 }
+
+.delete-data {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.delete-data > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  font-size: 0.875rem;
+  animation: fade 200ms ease-out;
+}
