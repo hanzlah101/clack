@@ -159,3 +159,22 @@ kbd {
   padding-bottom: 0;
   border-bottom: 0;
 }
+
+@media (hover: hover) and (pointer: fine) {
+  .mode-option:not([aria-pressed="true"]):hover {
+    color: var(--text);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .caret {
+    transition: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .words {
+    height: calc(var(--type-size) * 0.8 * 1.6 * 3);
+    font-size: calc(var(--type-size) * 0.8);
+  }
+}
