@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clack · Settings</title>
+  <meta name="description" content="Choose a theme, text size and key sound for Clack.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/settings.css">
+  <script src="js/common.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell">
+      <a class="logo" href="index.html">Clack<span class="logo-caret" aria-hidden="true"></span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">test</a>
+        <a href="stats.html">stats</a>
+        <a href="learn.html">learn</a>
+        <a href="settings.html" aria-current="page">settings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell page">
+    <div class="page-head">
+      <h1>Settings</h1>
+      <p class="muted">Changes save straight away.</p>
+    </div>
+
+    <section class="card settings" id="settings">
+      <div class="setting">
+        <div>
+          <span id="theme-label">Theme</span>
+          <p>Colours for every page.</p>
+        </div>
+        <div class="segmented" role="radiogroup" aria-labelledby="theme-label">
+          <label><input type="radio" name="theme" value="light"><span>Light</span></label>
+          <label><input type="radio" name="theme" value="dark"><span>Dark</span></label>
+        </div>
+      </div>
+
+      <div class="setting">
+        <div>
+          <span id="size-label">Text size</span>
+          <p>Size of all text on the site, typing test included.</p>
+        </div>
+        <div class="segmented" role="radiogroup" aria-labelledby="size-label">
+          <label><input type="radio" name="fontSize" value="small"><span>Small</span></label>
+          <label><input type="radio" name="fontSize" value="medium"><span>Medium</span></label>
+          <label><input type="radio" name="fontSize" value="large"><span>Large</span></label>
+        </div>
+      </div>
+
+      <div class="setting">
+        <div>
+          <span id="sound-label">Key sound</span>
+          <p>Recorded Cherry MX Red switches. Sounds from <a href="https://mechvibes.com">Mechvibes</a>, CC BY 4.0.</p>
+        </div>
+        <button class="switch" id="sound" type="button" role="switch" aria-checked="true" aria-labelledby="sound-label"></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <p>© 2026 Clack</p>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
