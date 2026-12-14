@@ -101,3 +101,15 @@
   font-size: 0.875rem;
   animation: fade 200ms ease-out;
 }
+
+@media (hover: hover) and (pointer: fine) {
+  .section-links a:hover {
+    color: var(--text);
+  }
+}
+
+@media (max-width: 640px) {
+  .summary {
+    padding: 16px;
+  }
+}
