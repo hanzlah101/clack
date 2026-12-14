@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clack · Learn</title>
+  <meta name="description" content="Where to put your fingers, a few typing tips and how Clack works out your score.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/learn.css">
+  <script src="js/common.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell">
+      <a class="logo" href="index.html">Clack<span class="logo-caret" aria-hidden="true"></span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">test</a>
+        <a href="stats.html">stats</a>
+        <a href="learn.html" aria-current="page">learn</a>
+        <a href="settings.html">settings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell page">
+    <div class="page-head">
+      <h1>Touch typing basics</h1>
+      <p class="muted">Four short lessons. Read them once, then practise.</p>
+    </div>
+
+    <div class="doc">
+      <nav class="toc" aria-label="On this page">
+        <p class="label">On this page</p>
+        <ol>
+          <li><a href="#posture"><span class="section-number">01</span> Posture</a></li>
+          <li><a href="#home-row"><span class="section-number">02</span> Home row</a></li>
+          <li><a href="#finger-map"><span class="section-number">03</span> Finger map</a></li>
+          <li><a href="#scoring"><span class="section-number">04</span> Scoring</a></li>
+        </ol>
+      </nav>
+
+      <div class="lessons">
+        <section class="lesson" id="posture">
+          <h2><span class="section-number">01</span> Posture</h2>
+          <p>Good posture lets you type for longer without strain, and it keeps your hands in the same place so your fingers can find the keys on their own.</p>
+          <ul class="checklist">
+            <li>Sit up straight with your feet flat on the floor.</li>
+            <li>Keep your wrists level and let them float above the desk.</li>
+            <li>Put the top of the screen at eye height.</li>
+            <li>Keep your eyes on the screen, not on your hands.</li>
+          </ul>
+        </section>
+
+        <section class="lesson" id="home-row">
+          <h2><span class="section-number">02</span> Home row</h2>
+          <p>Every finger starts and ends on the home row. Rest your left fingers on <strong>A S D F</strong> and your right fingers on <strong>J K L ;</strong>, with both thumbs on the space bar.</p>
+          <p>Feel for the small bumps on <strong>F</strong> and <strong>J</strong>. They let you find the home row without looking down.</p>
+          <div class="home-keys" aria-hidden="true">
+            <span class="key" data-finger="pinky">a</span>
+            <span class="key" data-finger="ring">s</span>
+            <span class="key" data-finger="middle">d</span>
+            <span class="key home" data-finger="index">f</span>
+            <span class="key-gap"></span>
+            <span class="key home" data-finger="index">j</span>
+            <span class="key" data-finger="middle">k</span>
+            <span class="key" data-finger="ring">l</span>
+            <span class="key" data-finger="pinky">;</span>
+          </div>
+          <div class="actions">
+            <a class="button button-primary" href="index.html?practice=home">Practise home row</a>
+            <span class="muted">Starts a test with home-row words.</span>
+          </div>
+        </section>
+
+        <section class="lesson" id="finger-map">
+          <h2><span class="section-number">03</span> Finger map</h2>
+          <p>Each finger covers one column of keys, moving up and down from its home key. The coloured edge on each key shows which finger presses it.</p>
+
+          <figure class="figure" aria-labelledby="finger-map-caption">
+            <div class="keyboard" role="img" aria-label="Keyboard with each key marked by the finger that presses it. Left index finger rests on F, right index finger rests on J.">
+              <div class="key-row">
+                <span class="key" data-finger="pinky">q</span>
+                <span class="key" data-finger="ring">w</span>
+                <span class="key" data-finger="middle">e</span>
+                <span class="key" data-finger="index">r</span>
+                <span class="key" data-finger="index">t</span>
+                <span class="key" data-finger="index">y</span>
+                <span class="key" data-finger="index">u</span>
+                <span class="key" data-finger="middle">i</span>
+                <span class="key" data-finger="ring">o</span>
+                <span class="key" data-finger="pinky">p</span>
+              </div>
+              <div class="key-row">
+                <span class="key" data-finger="pinky">a</span>
+                <span class="key" data-finger="ring">s</span>
+                <span class="key" data-finger="middle">d</span>
+                <span class="key home" data-finger="index">f</span>
+                <span class="key" data-finger="index">g</span>
+                <span class="key" data-finger="index">h</span>
+                <span class="key home" data-finger="index">j</span>
+                <span class="key" data-finger="middle">k</span>
+                <span class="key" data-finger="ring">l</span>
+                <span class="key" data-finger="pinky">;</span>
+              </div>
+              <div class="key-row">
+                <span class="key" data-finger="pinky">z</span>
+                <span class="key" data-finger="ring">x</span>
+                <span class="key" data-finger="middle">c</span>
+                <span class="key" data-finger="index">v</span>
+                <span class="key" data-finger="index">b</span>
+                <span class="key" data-finger="index">n</span>
+                <span class="key" data-finger="index">m</span>
+                <span class="key" data-finger="middle">,</span>
+                <span class="key" data-finger="ring">.</span>
+                <span class="key" data-finger="pinky">/</span>
+              </div>
+              <div class="key-row">
+                <span class="key key-space" data-finger="thumb">space</span>
+              </div>
+            </div>
+
+            <ul class="legend" id="finger-map-caption">
+              <li data-finger="pinky">Pinky</li>
+              <li data-finger="ring">Ring</li>
+              <li data-finger="middle">Middle</li>
+              <li data-finger="index">Index</li>
+              <li data-finger="thumb">Thumbs</li>
+            </ul>
+          </figure>
+        </section>
+
+        <section class="lesson" id="scoring">
+          <h2><span class="section-number">04</span> Scoring</h2>
+          <p>Every finished test shows these numbers on the results page.</p>
+          <dl class="scoring">
+            <dt>WPM</dt>
+            <dd>Correct characters in correct words, divided by 5, per minute. Five characters count as one word.</dd>
+            <dt>Raw WPM</dt>
+            <dd>The same as WPM, but counts every character you typed, mistakes included.</dd>
+            <dt>Accuracy</dt>
+            <dd>The share of key presses that matched the letter you were meant to type.</dd>
+            <dt>Characters</dt>
+            <dd>Correct and wrong letters in the words you typed, including extra and missed ones.</dd>
+            <dt>Consistency</dt>
+            <dd>How steady your speed was from one second to the next. Higher is steadier.</dd>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <p>© 2026 Clack</p>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
