@@ -1,0 +1,22 @@
+/* Settings */
+
+.settings {
+  padding: 8px 24px;
+}
+
+.setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 0;
+}
+
+.setting + .setting {
+  border-top: 1px solid var(--line);
+}
+
+.setting p {
+  color: var(--grey);
+  font-size: 0.875rem;
+}
